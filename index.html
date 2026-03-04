@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1a1a2e" />
+    <meta name="description" content="AutoEscuela Elite - Aprende a conducir con los mejores profesionales." />
+    <title>AutoEscuela Elite | Aprende a Conducir</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="prog"></div>
+
+    <nav id="nb">
+        <a href="#inicio" class="logo">
+            <div class="logo-icon">🚗</div><span>Auto<em>Elite</em></span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#videos">Videos</a></li>
+            <li><a href="#instructores">Instructores</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contacto" class="nav-cta">Inscribirme</a></li>
+        </ul>
+        <button class="hamburger" id="hbg"><span></span><span></span><span></span></button>
+    </nav>
+
+    <div class="mobile-menu" id="mm">
+        <a href="#servicios" onclick="cm()">Servicios</a>
+        <a href="#nosotros" onclick="cm()">Nosotros</a>
+        <a href="#videos" onclick="cm()">Videos</a>
+        <a href="#instructores" onclick="cm()">Instructores</a>
+        <a href="#testimonios" onclick="cm()">Testimonios</a>
+        <a href="#faq" onclick="cm()">FAQ</a>
+        <a href="#contacto" onclick="cm()">Inscribirme</a>
+    </div>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div>
+                <div class="hero-badge"><i class="fas fa-circle"></i> Matrículas abiertas 2025</div>
+                <h1>Aprende a conducir con <span>los mejores expertos</span></h1>
+                <p>En AutoEscuela Elite llevamos más de 15 años formando conductores seguros, responsables y
+                    competentes. Tu primer paso hacia la libertad empieza aquí.</p>
+                <div class="btns">
+                    <a href="#contacto" class="btn-p"><i class="fas fa-graduation-cap"></i> Empezar ahora</a>
+                    <a href="#videos" class="btn-s"><i class="fas fa-play"></i> Ver videos</a>
+                </div>
+                <div class="hero-stats">
+                    <div>
+                        <div class="stat-num">15K+</div>
+                        <div class="stat-lbl">Alumnos graduados</div>
+                    </div>
+                    <div>
+                        <div class="stat-num">98%</div>
+                        <div class="stat-lbl">Tasa de aprobación</div>
+                    </div>
+                    <div>
+                        <div class="stat-num">15</div>
+                        <div class="stat-lbl">Años de experiencia</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-card">
+                <div class="vthumb" onclick="om('Tour por la Academia')">
+                    <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=600&q=80"
+                        alt="conducción" />
+                    <div class="play-circle"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="mini-cards">
+                    <div class="mc"><i class="fas fa-shield-alt"></i>
+                        <div><strong>100% Seguro</strong><small>Vehículos modernos</small></div>
+                    </div>
+                    <div class="mc"><i class="fas fa-star"></i>
+                        <div><strong>4.9 / 5.0</strong><small>Calificación</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <div class="container">
+            <div class="sh fi">
+                <div class="tag">Nuestros Servicios</div>
+                <h2>Planes diseñados para ti</h2>
+                <p>Diferentes modalidades adaptadas a tu ritmo, horario y necesidades específicas.</p>
+            </div>
+            <div class="sg">
+                <div class="sc fi">
+                    <div class="si"><i class="fas fa-car"></i></div>
+                    <h3>Curso Básico</h3>
+                    <p>Ideal para principiantes. Aprende desde cero con clases teóricas y prácticas guiadas por
+                        expertos.</p>
+                    <div class="price">$299.000 <span>/ curso completo</span></div>
+                </div>
+                <div class="sc fi">
+                    <div class="si"><i class="fas fa-road"></i></div>
+                    <h3>Curso Intensivo</h3>
+                    <p>Obtén tu licencia en menos tiempo con nuestro programa intensivo de clases diarias y simuladores.
+                    </p>
+                    <div class="price">$399.000 <span>/ 2 semanas</span></div>
+                </div>
+                <div class="sc fi">
+                    <div class="si"><i class="fas fa-cog"></i></div>
+                    <h3>Transmisión Manual</h3>
+                    <p>Domina el embrague y la palanca. El curso completo para quienes quieren control total del
+                        vehículo.</p>
+                    <div class="price">$349.000 <span>/ curso completo</span></div>
+                </div>
+                <div class="sc fi">
+                    <div class="si"><i class="fas fa-truck"></i></div>
+                    <h3>Vehículos Pesados</h3>
+                    <p>Certificación profesional para conducir camiones y vehículos de carga con instructores
+                        especializados.</p>
+                    <div class="price">$599.000 <span>/ curso profesional</span></div>
+                </div>
+                <div class="sc fi">
+                    <div class="si"><i class="fas fa-redo-alt"></i></div>
+                    <h3>Repaso y Actualización</h3>
+                    <p>Para conductores que desean reforzar técnicas o actualizar sus conocimientos sobre normativa
+                        vial.</p>
+                    <div class="price">$149.000 <span>/ 5 clases</span></div>
+                </div>
+                <div class="sc fi">
+                    <div class="si"><i class="fas fa-brain"></i></div>
+                    <h3>Simulador Virtual</h3>
+                    <p>Practica en simuladores de última generación antes de salir a la vía real. La forma más segura.
+                    </p>
+                    <div class="price">$80.000 <span>/ sesión</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros">
+        <div class="container">
+            <div class="sh fi">
+                <div class="tag">Sobre Nosotros</div>
+                <h2>¿Quiénes somos?</h2>
+                <p>Una institución comprometida con la formación de conductores seguros que contribuyan positivamente a
+                    la cultura vial.</p>
+            </div>
+            <div class="mvg">
+                <div class="mvc fi">
+                    <div class="mvi"><i class="fas fa-bullseye"></i></div>
+                    <h3>Nuestra Misión</h3>
+                    <p>Formar conductores competentes, seguros y responsables mediante procesos modernos y
+                        personalizados, alineados con la normatividad vial vigente, contribuyendo a la reducción de
+                        accidentes de tránsito.</p>
+                </div>
+                <div class="mvc hl fi">
+                    <div class="mvi"><i class="fas fa-eye"></i></div>
+                    <h3>Nuestra Visión</h3>
+                    <p>Para 2030, ser la autoescuela líder a nivel nacional, reconocida por la excelencia educativa, la
+                        innovación tecnológica y el impacto positivo en la seguridad vial de nuestra comunidad.</p>
+                </div>
+                <div class="mvc fi">
+                    <div class="mvi"><i class="fas fa-award"></i></div>
+                    <h3>Nuestro Propósito</h3>
+                    <p>Transformar la manera en que las personas aprenden a conducir, priorizando la seguridad, la
+                        confianza y una cultura vial responsable que salve vidas en nuestras carreteras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="valores">
+        <div class="container">
+            <div class="sh fi">
+                <div class="tag">Nuestros Valores</div>
+                <h2>Los principios que nos guían</h2>
+                <p>Cada decisión en AutoEscuela Elite está fundamentada en valores sólidos que garantizan la mejor
+                    experiencia.</p>
+            </div>
+            <div class="vg">
+                <div class="vi fi">
+                    <div class="vn">01</div>
+                    <div class="vt">
+                        <h4>🛡️ Seguridad</h4>
+                        <p>La seguridad del alumno y de todos los usuarios viales es nuestra prioridad absoluta en cada
+                            clase.</p>
+                    </div>
+                </div>
+                <div class="vi fi">
+                    <div class="vn">02</div>
+                    <div class="vt">
+                        <h4>⭐ Excelencia</h4>
+                        <p>Nos exigimos los más altos estándares en enseñanza, infraestructura y atención al cliente.
+                        </p>
+                    </div>
+                </div>
+                <div class="vi fi">
+                    <div class="vn">03</div>
+                    <div class="vt">
+                        <h4>🤝 Compromiso</h4>
+                        <p>Acompañamos a cada alumno hasta lograr su objetivo con seguimiento personalizado.</p>
+                    </div>
+                </div>
+                <div class="vi fi">
+                    <div class="vn">04</div>
+                    <div class="vt">
+                        <h4>💡 Innovación</h4>
+                        <p>Incorporamos tecnología y metodologías modernas para un aprendizaje más efectivo y dinámico.
+                        </p>
+                    </div>
+                </div>
+                <div class="vi fi">
+                    <div class="vn">05</div>
+                    <div class="vt">
+                        <h4>❤️ Responsabilidad</h4>
+                        <p>Fomentamos la cultura vial y el respeto hacia todos los actores de la vía pública.</p>
+                    </div>
+                </div>
+                <div class="vi fi">
+                    <div class="vn">06</div>
+                    <div class="vt">
+                        <h4>🌱 Inclusión</h4>
+                        <p>Garantizamos acceso equitativo a nuestra enseñanza sin importar edad, experiencia o
+                            condición.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="videos">
+        <div class="container">
+            <div class="sh fi">
+                <div class="tag">Videos</div>
+                <h2>Conoce nuestra academia</h2>
+                <p>Mira cómo son nuestras clases, instalaciones y testimonios de alumnos graduados.</p>
+            </div>
+            <div class="vids fi">
+                <div class="vitem" onclick="om('Recorrido por la Academia')"><img
+                        src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&q=80" alt="academia" />
+                    <div class="vov">
+                        <div class="vplay"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="vlbl">🎬 Recorrido por la Academia</div>
+                </div>
+                <div class="vitem" onclick="om('Clase práctica en vía')"><img
+                        src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="clase" />
+                    <div class="vov">
+                        <div class="vplay"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="vlbl">🚗 Clase práctica</div>
+                </div>
+                <div class="vitem" onclick="om('Simulador virtual 360°')"><img
+                        src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=400&q=80" alt="simulador" />
+                    <div class="vov">
+                        <div class="vplay"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="vlbl">💻 Simulador virtual</div>
+                </div>
+                <div class="vitem" onclick="om('Clase teórica de tránsito')"><img
+                        src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=400&q=80" alt="aula" />
+                    <div class="vov">
+                        <div class="vplay"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="vlbl">📚 Clase teórica</div>
+                </div>
+                <div class="vitem" onclick="om('Historias de éxito')"><img
+                        src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=400&q=80" alt="alumno" />
+                    <div class="vov">
+                        <div class="vplay"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="vlbl">🎓 Historias de éxito</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="instructores">
+        <div class="container">
+            <div class="sh fi">
+                <div class="tag">Nuestro Equipo</div>
+                <h2>Instructores certificados</h2>
+                <p>Aprende con los mejores. Nuestro equipo tiene certificación oficial y amplia experiencia en formación
+                    vial.</p>
+            </div>
+            <div class="tg">
+                <div class="tc fi">
+                    <div class="tph"><img src="/img/mi_foto.jpeg" style="width: 100%; height: 100%;"
+                        alt="conducción" /></div>
+                    <div class="ti">
+                        <h4>Carlos Rodríguez</h4>
+                        <div class="trole">Instructor Principal</div>
+                        <div class="tstats">
+                            <div class="ts"><strong>12</strong><small>Años exp.</small></div>
+                            <div class="ts"><strong>2.3K</strong><small>Alumnos</small></div>
+                            <div class="ts"><strong>4.9⭐</strong><small>Rating</small></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tc fi">
+                    <div class="tph"><i class="fas fa-user-circle"></i></div>
+                    <div class="ti">
+                        <h4>Ana María Gómez</h4>
+                        <div class="trole">Instructora Teórica</div>
+                        <div class="tstats">
+                            <div class="ts"><strong>8</strong><small>Años exp.</small></div>
+                            <div class="ts"><strong>1.8K</strong><small>Alumnos</small></div>
+                            <div class="ts"><strong>5.0⭐</strong><small>Rating</small></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tc fi">
+                    <div class="tph"><i class="fas fa-user-circle"></i></div>
+                    <div class="ti">
+                        <h4>Miguel Torres</h4>
+                        <div class="trole">Instructor de Pesados</div>
+                        <div class="tstats">
+                            <div class="ts"><strong>15</strong><small>Años exp.</small></div>
+                            <div class="ts"><strong>900</strong><small>Alumnos</small></div>
+                            <div class="ts"><strong>4.8⭐</strong><small>Rating</small></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tc fi">
+                    <div class="tph"><i class="fas fa-user-circle"></i></div>
+                    <div class="ti">
+                        <h4>Laura Castillo</h4>
+                        <div class="trole">Experta en Simuladores</div>
+                        <div class="tstats">
+                            <div class="ts"><strong>5</strong><small>Años exp.</small></div>
+                            <div class="ts"><strong>650</strong><small>Alumnos</small></div>
+                            <div class="ts"><strong>4.9⭐</strong><small>Rating</small></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios">
+        <div class="container">
+            <div class="sh fi">
+                <div class="tag">Testimonios</div>
+                <h2>Lo que dicen nuestros alumnos</h2>
+                <p>Más de 15.000 conductores ya obtuvieron su licencia con nosotros.</p>
+            </div>
+            <div class="testis">
+                <div class="tcard fi">
+                    <div class="stars">★★★★★</div>
+                    <p class="ttext">"Excelente academia. Los instructores son muy pacientes y profesionales. Aprobé el
+                        examen al primer intento gracias a la preparación que me dieron. ¡Totalmente recomendados!"</p>
+                    <div class="tauth">
+                        <div class="avt">SM</div>
+                        <div>
+                            <div class="tname">Sofía Martínez</div>
+                            <div class="tmeta">Graduada hace 2 meses • Bogotá</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tcard fi">
+                    <div class="stars">★★★★★</div>
+                    <p class="ttext">"Los simuladores son increíbles, me dieron mucha confianza antes de manejar en vía
+                        real. El instructor Carlos es genial, muy didáctico. Completamente satisfecho."</p>
+                    <div class="tauth">
+                        <div class="avt">JP</div>
+                        <div>
+                            <div class="tname">Juan Pablo Ruiz</div>
+                            <div class="tmeta">Graduado hace 1 mes • Medellín</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tcard fi">
+                    <div class="stars">★★★★★</div>
+                    <p class="ttext">"Hice el curso intensivo en 2 semanas y fue una experiencia extraordinaria.
+                        Instalaciones modernas, horarios flexibles y equipo humano excepcional."</p>
+                    <div class="tauth">
+                        <div class="avt">VL</div>
+                        <div>
+                            <div class="tname">Valentina López</div>
+                            <div class="tmeta">Graduada hace 3 semanas • Cali</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="container">
+            <div class="sh fi">
+                <div class="tag">Preguntas Frecuentes</div>
+                <h2>¿Tienes dudas? Las respondemos</h2>
+                <p>Las preguntas más comunes de nuestros futuros alumnos.</p>
+            </div>
+            <div class="faqlist">
+                <div class="fq fi"><button class="fqbtn" onclick="tf(this)">¿Cuántas clases incluye el curso básico?
+                        <div class="ftog"><i class="fas fa-plus"></i></div>
+                    </button>
+                    <div class="fans">
+                        <p>El curso básico incluye 20 clases teóricas y 15 clases prácticas de manejo en vía real.
+                            Además, 5 sesiones de simulador virtual y todo el material didáctico digital necesario.</p>
+                    </div>
+                </div>
+                <div class="fq fi"><button class="fqbtn" onclick="tf(this)">¿Qué documentos necesito para inscribirme?
+                        <div class="ftog"><i class="fas fa-plus"></i></div>
+                    </button>
+                    <div class="fans">
+                        <p>Solo necesitas tu documento de identidad vigente, un examen médico de aptitud psicofísica
+                            (disponible en nuestras instalaciones aliadas) y el pago del curso.</p>
+                    </div>
+                </div>
+                <div class="fq fi"><button class="fqbtn" onclick="tf(this)">¿Ofrecen horarios flexibles para
+                        trabajadores? <div class="ftog"><i class="fas fa-plus"></i></div></button>
+                    <div class="fans">
+                        <p>Sí, contamos con horarios en mañana, tarde y noche, además de clases los sábados. La
+                            flexibilidad de horario es una de nuestras principales ventajas.</p>
+                    </div>
+                </div>
+                <div class="fq fi"><button class="fqbtn" onclick="tf(this)">¿Garantizan que pasaré el examen de
+                        conducción? <div class="ftog"><i class="fas fa-plus"></i></div></button>
+                    <div class="fans">
+                        <p>Nuestra tasa de aprobación en primer intento es del 98%. Si no apruebas, te ofrecemos clases
+                            adicionales gratuitas sin costo extra hasta que estés listo.</p>
+                    </div>
+                </div>
+                <div class="fq fi"><button class="fqbtn" onclick="tf(this)">¿Puedo pagar en cuotas? <div class="ftog"><i
+                                class="fas fa-plus"></i></div></button>
+                    <div class="fans">
+                        <p>Sí, aceptamos efectivo, transferencia y tarjetas. También ofrecemos hasta 6 cuotas sin
+                            interés con tarjetas de crédito afiliadas a nuestra academia.</p>
+                    </div>
+                </div>
+                <div class="fq fi"><button class="fqbtn" onclick="tf(this)">¿Los vehículos tienen doble comando? <div
+                            class="ftog"><i class="fas fa-plus"></i></div></button>
+                    <div class="fans">
+                        <p>Absolutamente. Todos nuestros vehículos de práctica tienen doble comando (freno y embrague
+                            del instructor) y sistemas de seguridad activa. Tu seguridad es nuestra prioridad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <div class="container">
+            <div class="sh fi">
+                <div class="tag">Contacto</div>
+                <h2>¡Empieza hoy mismo!</h2>
+                <p>Completa el formulario y un asesor te contactará en menos de 24 horas.</p>
+            </div>
+            <div class="cg">
+                <div class="fi">
+                    <div class="ci">
+                        <h3>Estamos aquí para ayudarte</h3>
+                        <p>No esperes más para obtener tu licencia. Nuestro equipo está listo para resolver todas tus
+                            dudas y guiarte en el proceso de inscripción.</p>
+                    </div>
+                    <div class="cdetails">
+                        <div class="citem">
+                            <div class="cicon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div><strong>Dirección</strong><span>Cra. 15 #85-32, Bogotá D.C.</span></div>
+                        </div>
+                        <div class="citem">
+                            <div class="cicon"><i class="fas fa-phone"></i></div>
+                            <div><strong>Teléfono</strong><span>+57 (601) 234-5678</span></div>
+                        </div>
+                        <div class="citem">
+                            <div class="cicon"><i class="fas fa-envelope"></i></div>
+                            <div><strong>Correo electrónico</strong><span>info@autoescuelaelite.com</span></div>
+                        </div>
+                        <div class="citem">
+                            <div class="cicon"><i class="fas fa-clock"></i></div>
+                            <div><strong>Horario de atención</strong><span>Lun – Sáb: 7:00 AM – 7:00 PM</span></div>
+                        </div>
+                    </div>
+                </div>
+                <form action="PEGAR_AQUI_TU_URL_DE_FORMSPREE" method="POST" class="cform fi" id="miFormulario">
+                    <div class="fr">
+                        <div class="fg">
+                            <label>Nombre</label>
+                            <input type="text" name="nombre" placeholder="Tu nombre" required />
+                        </div>
+                        <div class="fg">
+                            <label>Apellido</label>
+                            <input type="text" name="apellido" placeholder="Tu apellido" required />
+                        </div>
+                    </div>
+                    <div class="fr">
+                        <div class="fg">
+                            <label>Teléfono / WhatsApp</label>
+                            <input type="tel" name="telefono" placeholder="+57 300 000 0000" required />
+                        </div>
+                        <div class="fg">
+                            <label>Correo electrónico</label>
+                            <input type="email" name="email" placeholder="correo@ejemplo.com" required />
+                        </div>
+                    </div>
+                    <div class="fg">
+                        <label>Curso de interés</label>
+                        <select name="curso">
+                            <option value="Basico">Curso Básico</option>
+                            <option value="Intensivo">Curso Intensivo</option>
+                            <option value="Manual">Transmisión Manual</option>
+                            <option value="Pesados">Vehículos Pesados</option>
+                        </select>
+                    </div>
+                    <div class="fg">
+                        <label>Mensaje (opcional)</label>
+                        <textarea name="mensaje" placeholder="Cuéntanos sobre tus necesidades..."></textarea>
+                    </div>
+                    <button type="submit" class="fsub">
+                        <i class="fas fa-paper-plane"></i> Enviar solicitud
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="fg2">
+            <div class="fbrand">
+                <a href="#inicio" class="logo">
+                    <div class="logo-icon">🚗</div><span>Auto<em>Elite</em></span>
+                </a>
+                <p>Formando conductores seguros y responsables desde 2009. Tu licencia comienza aquí.</p>
+                <div class="fsoc">
+                    <a href="#" class="sb"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="sb"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="sb"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="sb"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="sb"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div>
+                <h5>Servicios</h5>
+                <ul>
+                    <li><a href="#servicios">Curso Básico</a></li>
+                    <li><a href="#servicios">Curso Intensivo</a></li>
+                    <li><a href="#servicios">Transmisión Manual</a></li>
+                    <li><a href="#servicios">Vehículos Pesados</a></li>
+                    <li><a href="#servicios">Simulador Virtual</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Academia</h5>
+                <ul>
+                    <li><a href="#nosotros">Misión y Visión</a></li>
+                    <li><a href="#instructores">Instructores</a></li>
+                    <li><a href="#videos">Videos</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Legal</h5>
+                <ul>
+                    <li><a href="#">Términos y condiciones</a></li>
+                    <li><a href="#">Política de privacidad</a></li>
+                    <li><a href="#">Certificaciones</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="fbot"><span>© 2025 AutoEscuela Elite. Todos los derechos reservados.</span><span>Hecho con ❤️ para
+                futuros conductores</span></div>
+    </footer>
+
+    <a href="https://wa.me/576012345678" target="_blank" class="wa" title="Chatea por WhatsApp"><i
+            class="fab fa-whatsapp"></i></a>
+    <div class="a11y-panel" id="a11yPanel">
+        <button class="a11y-toggle" onclick="toggleA11yMenu()" title="Opciones de accesibilidad">
+            <i class="fas fa-universal-access"></i>
+        </button>
+        <div class="a11y-menu" id="a11yMenu">
+            <button onclick="toggleDarkMode()" title="Modo Oscuro/Claro">
+                <i class="fas fa-moon"></i> <span>Contraste</span>
+            </button>
+            <button onclick="changeFontSize(1)" title="Aumentar letra">
+                <i class="fas fa-search-plus"></i> <span>Aumentar</span>
+            </button>
+            <button onclick="changeFontSize(-1)" title="Disminuir letra">
+                <i class="fas fa-search-minus"></i> <span>Reducir</span>
+            </button>
+            <button onclick="toggleTTS()" id="ttsBtn" title="Lectura en voz alta">
+                <i class="fas fa-volume-up"></i> <span>Lectura</span>
+            </button>
+        </div>
+    </div>
+
+    <button id="scrollToTop" onclick="goToTop()" title="Subir al inicio">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+
+    <div class="moverlay" id="modal" onclick="if(event.target===this)cm2()">
+        <div class="mbox">
+            <button class="mclose" onclick="cm2()"><i class="fas fa-times"></i></button>
+            <div class="mvideo">
+                <i class="fas fa-play-circle" style="font-size:4rem;color:#e63946;"></i>
+                <p id="vtitle" style="color:rgba(255,255,255,.75);font-size:1.05rem;font-weight:600;"></p>
+                <p style="font-size:.82rem;color:rgba(255,255,255,.35);">Conecta aquí tu enlace de YouTube o Vimeo</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"><i class="fas fa-check-circle"></i><span>¡Solicitud enviada! Te contactaremos
+            pronto.</span></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
